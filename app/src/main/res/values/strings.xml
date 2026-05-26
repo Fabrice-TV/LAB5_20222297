@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Recordatorios</string>
+    <string name="no_events">No hay eventos programados</string>
+    <string name="add_event">Agregar evento</string>
+    <string name="edit_event">Editar evento</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="select_date">Seleccionar fecha</string>
+    <string name="select_time">Seleccionar hora</string>
+    <string name="periodicity">Periodicidad</string>
+    <string name="once">Única vez</string>
+    <string name="annual">Anual</string>
+    <string name="notify">Notificar</string>
+    <string name="calendar">Calendario</string>
+    <string name="include_time">Incluir hora (opcional)</string>
+    <string name="event_name_hint">Nombre del evento</string>
+    <string name="delete_event">Eliminar evento</string>
+    <string name="notif_1day">1 día antes</string>
+    <string name="notif_3days">3 días antes</string>
+    <string name="notif_1week">1 semana antes</string>
+    <string name="notif_same_day">El mismo día</string>
+</resources>
